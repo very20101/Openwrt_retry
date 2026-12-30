@@ -101,6 +101,9 @@ cp -rf packages/op-retry/rust feeds/packages/lang/rust
 rm -rf feeds/packages/net/sing-box
 cp -rf packages/op-retry/pkg_modified/sing-box feeds/packages/net/sing-box
 
+rm -rf package/system/apk
+cp -rf packages/op-retry/pkg_modified/apk package/system/apk
+
 #rm -rf packages/opwrt_N1
 rm -rf packages/op-retry
 
